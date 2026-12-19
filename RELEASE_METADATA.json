@@ -1,0 +1,24 @@
+{
+  "repository_name": "financial-rag-crossencoder",
+  "github_owner": "ghantaram4",
+  "module": "financial_rag",
+  "demo_arguments": [
+    "ask",
+    "ACRN 2025 revenue?"
+  ],
+  "release_scope": "original_offline_mvp",
+  "implementation_commit": "d957e9008a4cfd5eab1e814f0cbbb1da9e6fda4d",
+  "description": "Offline financial evidence retrieval with exact fiscal-year/unit citations, chunk-boundary audits and fake pair-scoring contracts. No real CrossEncoder.",
+  "topics": [
+    "python",
+    "offline",
+    "rag",
+    "financial-data",
+    "data-provenance",
+    "reranking"
+  ],
+  "prepared_license": "MIT",
+  "real_model_integration_complete": false,
+  "hosted_ci_executed": false,
+  "original_fixture_cases": 16
+}
